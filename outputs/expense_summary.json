@@ -1,0 +1,24 @@
+{
+  "total_spend": 852.01,
+  "transaction_count": 2,
+  "average_spend_per_transaction": 426.0,
+  "spend_per_store": {
+    "Trader Joe": 840.0,
+    "Walmart": 12.01
+  },
+  "transactions_per_store": {
+    "Walmart": 1,
+    "Trader Joe": 1
+  },
+  "monthly_spend": {
+    "2010-08": 12.01,
+    "2014-06": 840.0
+  },
+  "quality_metrics": {
+    "total_processed": 2,
+    "low_confidence_receipts": 0,
+    "needs_manual_review": 0,
+    "high_confidence_rate": 1.0
+  },
+  "generated_at": "2026-04-26T12:29:32.572922"
+}

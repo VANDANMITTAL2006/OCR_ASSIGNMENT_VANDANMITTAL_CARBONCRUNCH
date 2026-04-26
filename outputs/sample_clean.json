@@ -1,0 +1,57 @@
+{
+  "store_name": {
+    "value": "Walmart",
+    "confidence": 0.91
+  },
+  "date": {
+    "value": "2020-10-18",
+    "confidence": 0.925
+  },
+  "items": [
+    {
+      "name": "Gv OATMEAL",
+      "price": 1.76,
+      "confidence": 0.754
+    },
+    {
+      "name": "OT 2002 TU",
+      "price": 6.74,
+      "confidence": 0.676
+    },
+    {
+      "name": "M ATHLETICS",
+      "price": 24.97,
+      "confidence": 0.922
+    },
+    {
+      "name": "DEXAS 15X20",
+      "price": 12.97,
+      "confidence": 0.908
+    },
+    {
+      "name": "PAY FROH PRIMARY",
+      "price": 49.9,
+      "confidence": 0.887
+    },
+    {
+      "name": "SCO11O04",
+      "price": 11.3,
+      "confidence": 0.722
+    },
+    {
+      "name": "Loa Pricee You Can Iryst_",
+      "price": 11.3,
+      "confidence": 0.644
+    }
+  ],
+  "items_count": 7,
+  "items_list_confidence": 0.788,
+  "total_amount": {
+    "value": 11.3,
+    "confidence": 0.59
+  },
+  "overall_confidence": 0.764,
+  "flags": [],
+  "needs_review": false,
+  "file": "2"
+}

@@ -1,0 +1,70 @@
+{
+  "store_name": {
+    "value": "Washington St _",
+    "confidence": 0.818
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0
+  },
+  "items": [
+    {
+      "name": "2X Menber",
+      "price": 23.99,
+      "confidence": 0.919
+    },
+    {
+      "name": "673919 FF BS BREAST",
+      "price": 6.49,
+      "confidence": 0.842
+    },
+    {
+      "name": "KS DICED TOM",
+      "price": 2.97,
+      "confidence": 0.907
+    },
+    {
+      "name": "967596 JAcKORGSALSA",
+      "price": 4.29,
+      "confidence": 0.717
+    },
+    {
+      "name": "878137 18CT EGGS",
+      "price": 6.29,
+      "confidence": 0.8
+    },
+    {
+      "name": "77053 GRAPE TOHATO",
+      "price": 6.49,
+      "confidence": 0.796
+    },
+    {
+      "name": "263423 CHPD ONION",
+      "price": 3.55,
+      "confidence": 0.909
+    },
+    {
+      "name": "22101 Hont Jack 2t",
+      "price": 85.61,
+      "confidence": 0.696
+    },
+    {
+      "name": "KKkr",
+      "price": 89.13,
+      "confidence": 0.614
+    }
+  ],
+  "items_count": 9,
+  "items_list_confidence": 0.8,
+  "total_amount": {
+    "value": 3.52,
+    "confidence": 0.59
+  },
+  "overall_confidence": 0.61,
+  "flags": [
+    "low_confidence_date",
+    "missing_date"
+  ],
+  "needs_review": false,
+  "file": "8"
+}

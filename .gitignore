@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# EasyOCR model cache (downloaded on first run)
+.EasyOCR/
+
+# Data — don't commit the full dataset
+data/AI-OCR dataset/
+
+# Outputs — keep only the sample files
+# outputs/*_result.json  (uncomment if you want to exclude all results)
+
+# Misc
+generate_docx.py
+*.docx
